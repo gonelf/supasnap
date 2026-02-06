@@ -1,0 +1,6 @@
+
+{
+  "name": "SnapPro Enhancer",
+  "description": "A high-end screenshot beautifier that adds professional gradients, shadows, and framing to your images. Features AI-powered color palette suggestions using Gemini.",
+  "requestFramePermissions": []
+}
